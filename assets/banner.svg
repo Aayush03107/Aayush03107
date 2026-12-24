@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050505"/><stop offset="1" stop-color="#171717"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".045"/></pattern>
+</defs>
+<rect width="1200" height="250" rx="12" fill="url(#bg)"/><rect width="1200" height="250" rx="12" fill="url(#grid)"/>
+<rect x="36" y="30" width="1128" height="190" rx="10" fill="none" stroke="#777" stroke-opacity=".45"/>
+<circle cx="62" cy="52" r="5" fill="#777"/><circle cx="80" cy="52" r="5" fill="#555"/><circle cx="98" cy="52" r="5" fill="#333"/>
+<text x="600" y="105" text-anchor="middle" fill="#f2f2f2" font-family="monospace" font-size="34" font-weight="700" letter-spacing="3">AAYUSH SHARMA</text>
+<text x="600" y="145" text-anchor="middle" fill="#bdbdbd" font-family="monospace" font-size="17">// BACKEND &amp; DISTRIBUTED SYSTEMS</text>
+<text x="600" y="185" text-anchor="middle" fill="#777" font-family="monospace" font-size="13">[ GO · C++ · SYSTEMS · INFRASTRUCTURE ]</text>
+</svg>

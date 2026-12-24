@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="235" viewBox="0 0 1000 235">
+<rect width="1000" height="235" rx="10" fill="#0d1117" stroke="#444"/><path d="M0 42H1000" stroke="#444"/>
+<circle cx="22" cy="21" r="5" fill="#777"/><circle cx="40" cy="21" r="5" fill="#555"/><circle cx="58" cy="21" r="5" fill="#333"/>
+<text x="82" y="26" fill="#888" font-family="monospace" font-size="13">aayush@github: ~/now</text>
+<g font-family="monospace" font-size="17">
+<text x="28" y="77" fill="#aaa">$</text><text x="48" y="77" fill="#eee">currently --building</text>
+<text x="28" y="111" fill="#888">→</text><text x="48" y="111" fill="#ddd">Distributed systems &amp; Raft consensus</text>
+<text x="28" y="145" fill="#888">→</text><text x="48" y="145" fill="#ddd">Go · Kubernetes · backend infrastructure</text>
+<text x="28" y="179" fill="#aaa">$</text><text x="48" y="179" fill="#eee">learning --next</text>
+<text x="28" y="208" fill="#aaa">$</text><text x="48" y="208" fill="#eee">System Design &amp; Cloud Native</text>
+<rect x="315" y="194" width="9" height="18" fill="#ddd"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+</g></svg>
